@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid six-field input accepted,Header and all six fields are present; value 42 is numeric and non-negative,PASS,normal-test.png
+T02,Missing or empty input,Empty input identified and not accepted as valid data,File is empty; no header or records are present,PASS,missing-test.png
+T03,Constraint violation,Negative value rejected under the documented value >= 0 constraint,Value -5 violates the non-negative constraint,PASS,constraint-test.png
